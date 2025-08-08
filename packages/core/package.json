@@ -24,7 +24,7 @@
   },
   "homepage": "https://github.com/icedream/musicbot#readme",
   "dependencies": {
-    "convict": "^4.0.1",
+    "convict": "^6.2.4",
     "npmlog": "^4.1.2",
     "stream-splitter": "^0.3.2",
     "tempy": "^0.2.1"
