@@ -27,7 +27,7 @@
   "dependencies": {
     "@musicbot/core": "^0.0.1",
     "bunyan": "^1.8.12",
-    "convict": "^4.0.1",
+    "convict": "^6.2.4",
     "temp": "^0.8.3"
   },
   "devDependencies": {
